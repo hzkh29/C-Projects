@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hezek\\Downloads\\New folder\\BMICalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9151C9DC-F939-4CAA-85A7-DC2792C42CCC}|BMICalculator.csproj|c:\\users\\hezek\\downloads\\new folder\\bmicalculator\\bmiwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9151C9DC-F939-4CAA-85A7-DC2792C42CCC}|BMICalculator.csproj|solutionrelative:bmiwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9151C9DC-F939-4CAA-85A7-DC2792C42CCC}|BMICalculator.csproj|c:\\users\\hezek\\downloads\\new folder\\bmicalculator\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9151C9DC-F939-4CAA-85A7-DC2792C42CCC}|BMICalculator.csproj|solutionrelative:login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9151C9DC-F939-4CAA-85A7-DC2792C42CCC}|BMICalculator.csproj|c:\\users\\hezek\\downloads\\new folder\\bmicalculator\\bmiwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9151C9DC-F939-4CAA-85A7-DC2792C42CCC}|BMICalculator.csproj|solutionrelative:bmiwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9151C9DC-F939-4CAA-85A7-DC2792C42CCC}|BMICalculator.csproj|c:\\users\\hezek\\downloads\\new folder\\bmicalculator\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9151C9DC-F939-4CAA-85A7-DC2792C42CCC}|BMICalculator.csproj|solutionrelative:login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hezek\\Downloads\\New folder\\BMICalculator\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "Login.xaml.cs",
+              "ToolTip": "C:\\Users\\hezek\\Downloads\\New folder\\BMICalculator\\Login.xaml.cs",
+              "RelativeToolTip": "Login.xaml.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowEwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T02:32:30.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\hezek\\Downloads\\New folder\\BMICalculator\\Login.xaml",
+              "RelativeDocumentMoniker": "Login.xaml",
+              "ToolTip": "C:\\Users\\hezek\\Downloads\\New folder\\BMICalculator\\Login.xaml",
+              "RelativeToolTip": "Login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T02:32:33.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BmiWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hezek\\Downloads\\New folder\\BMICalculator\\BmiWindow.xaml",
+              "RelativeDocumentMoniker": "BmiWindow.xaml",
+              "ToolTip": "C:\\Users\\hezek\\Downloads\\New folder\\BMICalculator\\BmiWindow.xaml",
+              "RelativeToolTip": "BmiWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T02:27:54.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BmiWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hezek\\Downloads\\New folder\\BMICalculator\\BmiWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BmiWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hezek\\Downloads\\New folder\\BMICalculator\\BmiWindow.xaml.cs",
+              "RelativeToolTip": "BmiWindow.xaml.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAwwF0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T02:28:19.27Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

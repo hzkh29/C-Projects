@@ -1,0 +1,44 @@
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\bin\Debug\net8.0-windows\BMICalculator.exe
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\bin\Debug\net8.0-windows\BMICalculator.deps.json
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\bin\Debug\net8.0-windows\BMICalculator.runtimeconfig.json
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\bin\Debug\net8.0-windows\BMICalculator.dll
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\bin\Debug\net8.0-windows\BMICalculator.pdb
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BMICalculator_MarkupCompile.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BMICalculator_MarkupCompile.lref
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.g.resources
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.AssemblyInfoInputs.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.AssemblyInfo.cs
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.csproj.CoreCompileInputs.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.dll
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\refint\BMICalculator.dll
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.pdb
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.genruntimeconfig.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\ref\BMICalculator.dll
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BmiWindow.g.cs
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\BmiWindow.baml
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\Login.g.cs
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\BMICalculator\obj\Debug\net8.0-windows\Login.baml
+C:\Users\hezek\Downloads\New folder\BMICalculator\bin\Debug\net8.0-windows\BMICalculator.exe
+C:\Users\hezek\Downloads\New folder\BMICalculator\bin\Debug\net8.0-windows\BMICalculator.deps.json
+C:\Users\hezek\Downloads\New folder\BMICalculator\bin\Debug\net8.0-windows\BMICalculator.runtimeconfig.json
+C:\Users\hezek\Downloads\New folder\BMICalculator\bin\Debug\net8.0-windows\BMICalculator.dll
+C:\Users\hezek\Downloads\New folder\BMICalculator\bin\Debug\net8.0-windows\BMICalculator.pdb
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BmiWindow.g.cs
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\Login.g.cs
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BMICalculator_MarkupCompile.cache
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BMICalculator_MarkupCompile.lref
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BmiWindow.baml
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\Login.baml
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.g.resources
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.AssemblyInfoInputs.cache
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.AssemblyInfo.cs
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.csproj.CoreCompileInputs.cache
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.dll
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\refint\BMICalculator.dll
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.pdb
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\BMICalculator.genruntimeconfig.cache
+C:\Users\hezek\Downloads\New folder\BMICalculator\obj\Debug\net8.0-windows\ref\BMICalculator.dll

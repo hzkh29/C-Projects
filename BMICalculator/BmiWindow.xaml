@@ -1,0 +1,48 @@
+﻿<!--
+Project Name:     BMI Calculator
+Author:           Hezekiah Cua
+Date:             December 2025
+Description:      A calculator that computes a user's BMI
+-->
+
+<Window x:Class="BMICalculator.BmiWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BMICalculator"
+        mc:Ignorable="d"
+        WindowStyle="None"
+        Title="BMI Calculator" Height="400" Width="450">
+
+    <Grid Background="#f7f7f7">
+
+        <!-- App Title -->
+        <Label x:Name="lblAppTitle" Content="BodyBalance BMI" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,30,0,0" FontSize="22" FontWeight="Bold"/>
+
+        <!-- Page Title -->
+        <Label x:Name="lblPageTitle" Content="BMI Calculator" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,65,0,0" FontSize="13" Foreground="Gray"/>
+
+        <!-- Weight -->
+        <Label x:Name="lblWeight" Content="Weight (kg):" HorizontalAlignment="Left" Margin="90,120,0,0" VerticalAlignment="Top" Height="28" Width="100"/>
+        <TextBox x:Name="txtWeight" ToolTip="Enter your weight in kilos." HorizontalAlignment="Left" Margin="200,120,0,0" VerticalAlignment="Top" Width="160" Height="28"/>
+
+        <!-- Height -->
+        <Label x:Name="lblHeight" Content="Height (m):" HorizontalAlignment="Left" Margin="90,160,0,0" VerticalAlignment="Top" Height="28" Width="100"/>
+        <TextBox x:Name="txtHeight" ToolTip="Enter your height in meters." HorizontalAlignment="Left" Margin="200,160,0,0" VerticalAlignment="Top" Width="160" Height="28"/>
+
+        <!-- BMI Result -->
+        <Label x:Name="lblResult" Content="BMI Result:" HorizontalAlignment="Left" Margin="90,210,0,0" VerticalAlignment="Top" Height="28" Width="100"/>
+        <TextBox x:Name="txtResult" ToolTip="Result of the calculation." HorizontalAlignment="Left" Margin="200,210,0,0" VerticalAlignment="Top" Width="160" Height="28" IsReadOnly="True"/>
+
+        <!-- Category -->
+        <Label x:Name="lblCategory" Content="Category:" HorizontalAlignment="Left" Margin="90,250,0,0" VerticalAlignment="Top" Height="28" Width="100"/>
+        <TextBox x:Name="txtCategory" ToolTip="Your BMI category based on the result." HorizontalAlignment="Left" Margin="200,250,0,0" VerticalAlignment="Top" Width="160" Height="28" IsReadOnly="True"/>
+
+        <!-- Buttons -->
+        <Button x:Name="btnCalculate" Content="Calcula_te" HorizontalAlignment="Left" Margin="100,305,0,0" VerticalAlignment="Top" Width="90" Height="30" Click="btnCalculate_Click"/>
+        <Button x:Name="btnBMIClear" Content="_Clear" HorizontalAlignment="Left" Margin="195,305,0,0" VerticalAlignment="Top" Width="70" Height="30" Click="btnBMIClear_Click"/>
+        <Button x:Name="btnLogout" Content="_Logout" HorizontalAlignment="Left" Margin="270,305,0,0" VerticalAlignment="Top" Width="90" Height="30" Click="btnLogout_Click"/>
+
+    </Grid>
+</Window>

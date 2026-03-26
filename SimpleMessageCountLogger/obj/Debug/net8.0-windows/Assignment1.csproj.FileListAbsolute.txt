@@ -1,0 +1,40 @@
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\bin\Debug\net8.0-windows\Assignment1.exe
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\bin\Debug\net8.0-windows\Assignment1.deps.json
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\bin\Debug\net8.0-windows\Assignment1.runtimeconfig.json
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\bin\Debug\net8.0-windows\Assignment1.dll
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\bin\Debug\net8.0-windows\Assignment1.pdb
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\Assignment1_MarkupCompile.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\Assignment1_MarkupCompile.lref
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\Assignment1.g.resources
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\Assignment1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\Assignment1.AssemblyInfoInputs.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\Assignment1.AssemblyInfo.cs
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\Assignment1.csproj.CoreCompileInputs.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\Assignment1.dll
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\refint\Assignment1.dll
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\Assignment1.pdb
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\Assignment1.genruntimeconfig.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\Assignment1\obj\Debug\net8.0-windows\ref\Assignment1.dll
+C:\Users\hezek\Documents\C# Projects\Assignment1\bin\Debug\net8.0-windows\Assignment1.exe
+C:\Users\hezek\Documents\C# Projects\Assignment1\bin\Debug\net8.0-windows\Assignment1.deps.json
+C:\Users\hezek\Documents\C# Projects\Assignment1\bin\Debug\net8.0-windows\Assignment1.runtimeconfig.json
+C:\Users\hezek\Documents\C# Projects\Assignment1\bin\Debug\net8.0-windows\Assignment1.dll
+C:\Users\hezek\Documents\C# Projects\Assignment1\bin\Debug\net8.0-windows\Assignment1.pdb
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\Assignment1_MarkupCompile.cache
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\Assignment1_MarkupCompile.lref
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\Assignment1.g.resources
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\Assignment1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\Assignment1.AssemblyInfoInputs.cache
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\Assignment1.AssemblyInfo.cs
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\Assignment1.csproj.CoreCompileInputs.cache
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\Assignment1.dll
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\refint\Assignment1.dll
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\Assignment1.pdb
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\Assignment1.genruntimeconfig.cache
+C:\Users\hezek\Documents\C# Projects\Assignment1\obj\Debug\net8.0-windows\ref\Assignment1.dll

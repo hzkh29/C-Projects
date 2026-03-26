@@ -1,0 +1,40 @@
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\assignment2_MarkupCompile.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\bin\Debug\net8.0-windows\assignment2.exe
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\bin\Debug\net8.0-windows\assignment2.deps.json
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\bin\Debug\net8.0-windows\assignment2.runtimeconfig.json
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\bin\Debug\net8.0-windows\assignment2.dll
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\bin\Debug\net8.0-windows\assignment2.pdb
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\assignment2_MarkupCompile.lref
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\assignment2.g.resources
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\assignment2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\assignment2.AssemblyInfoInputs.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\assignment2.AssemblyInfo.cs
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\assignment2.csproj.CoreCompileInputs.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\assignment2.dll
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\refint\assignment2.dll
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\assignment2.pdb
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\assignment2.genruntimeconfig.cache
+C:\Users\hezek\OneDrive\Desktop\Term 3\OOP 2\assignment2\obj\Debug\net8.0-windows\ref\assignment2.dll
+C:\Users\hezek\Documents\C# Projects\TicTacToe\bin\Debug\net8.0-windows\assignment2.exe
+C:\Users\hezek\Documents\C# Projects\TicTacToe\bin\Debug\net8.0-windows\assignment2.deps.json
+C:\Users\hezek\Documents\C# Projects\TicTacToe\bin\Debug\net8.0-windows\assignment2.runtimeconfig.json
+C:\Users\hezek\Documents\C# Projects\TicTacToe\bin\Debug\net8.0-windows\assignment2.dll
+C:\Users\hezek\Documents\C# Projects\TicTacToe\bin\Debug\net8.0-windows\assignment2.pdb
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\assignment2_MarkupCompile.cache
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\assignment2_MarkupCompile.lref
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\assignment2.g.resources
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\assignment2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\assignment2.AssemblyInfoInputs.cache
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\assignment2.AssemblyInfo.cs
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\assignment2.csproj.CoreCompileInputs.cache
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\assignment2.dll
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\refint\assignment2.dll
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\assignment2.pdb
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\assignment2.genruntimeconfig.cache
+C:\Users\hezek\Documents\C# Projects\TicTacToe\obj\Debug\net8.0-windows\ref\assignment2.dll

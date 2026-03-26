@@ -1,0 +1,74 @@
+﻿<!--
+        Program Name:       Tic Tac Toe
+        Author:             Hezekiah Cua
+        Date:               October 2025
+        Description:        A tic tac toe game assignment
+    
+ -->
+
+<Window x:Class="assignment2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:assignment2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="500" Width="500">
+
+    <Grid Height="500" Width="500" VerticalAlignment="Top">
+
+        <!-- Buttons -->
+
+        <!-- Choose Player Button -->
+        <Button x:Name="btnChoosePlayer" Content="_Choose Player" ToolTip="Choose a player" HorizontalAlignment="Left" Margin="55,76,0,0" VerticalAlignment="Top" Height="49" Width="101" Click="btnChoosePlayer_Click"/>
+        <!-- XO Buttons -->
+        <Button x:Name="btn0" Content="_1" HorizontalAlignment="Left" Margin="55,133,0,0" VerticalAlignment="Top" Height="100" Width="100" Click="btn1_Click"/>
+        <Button x:Name="btn1" Content="_2" HorizontalAlignment="Left" Margin="160,133,0,0" VerticalAlignment="Top" Height="100" Width="100" Click="btn1_Click" />
+        <Button x:Name="btn2" Content="_3" HorizontalAlignment="Left" Margin="265,133,0,0" VerticalAlignment="Top" Height="100" Width="100" Click="btn1_Click" />
+        <Button x:Name="btn3" Content="_4" HorizontalAlignment="Left" Margin="55,238,0,0" VerticalAlignment="Top" Height="100" Width="100" Click="btn1_Click" />
+        <Button x:Name="btn4" Content="_5" HorizontalAlignment="Left" Margin="160,238,0,0" VerticalAlignment="Top" Height="100" Width="100" Click="btn1_Click" />
+        <Button x:Name="btn5" Content="_6" HorizontalAlignment="Left" Margin="265,238,0,0" VerticalAlignment="Top" Height="100" Width="100" Click="btn1_Click" />
+        <Button x:Name="btn6" Content="_7" HorizontalAlignment="Left" Margin="55,343,0,0" VerticalAlignment="Top" Height="100" Width="100" Click="btn1_Click" />
+        <Button x:Name="btn7" Content="_8" HorizontalAlignment="Left" Margin="160,343,0,0" VerticalAlignment="Top" Height="100" Width="100" Click="btn1_Click" />
+        <Button x:Name="btn8" Content="_9" HorizontalAlignment="Left" Margin="265,343,0,0" VerticalAlignment="Top" Height="100" Width="100" Click="btn1_Click" />
+        <!-- Reset Button-->
+        <Button x:Name="btnReset" Content="_Reset" ToolTip="Reset the game" HorizontalAlignment="Left" Margin="407,382,0,0" VerticalAlignment="Top" Height="28" Width="43" Click="btnChoosePlayer_Copy_Click"/>
+        <!-- Exit Button -->
+        <Button x:Name="btnExit" Content="_Exit" ToolTip="Close the game" HorizontalAlignment="Left" Margin="407,415,0,0" VerticalAlignment="Top" Height="28" Width="43" Click="btnExit_Click"/>
+
+        <!-- Labels -->
+
+        <!-- App Title -->
+        <Label x:Name="lblTicTacToeMainTitle" Content="Tic Tac Toe" HorizontalAlignment="Left" Margin="50,2,0,0" VerticalAlignment="Top" FontSize="20" FontWeight="Bold" />
+        <!--
+        <Label x:Name="lblButtonClicked" Content="Label" HorizontalAlignment="Left" Margin="420,10,0,0" VerticalAlignment="Top" />
+        -->
+        <!-- Score Title -->
+        <Label x:Name="lblScore" Content="Scores" HorizontalAlignment="Left" Margin="398,112,0,0" VerticalAlignment="Top" FontWeight="DemiBold" />
+
+        <!-- Player Names Labels -->
+        <Label x:Name="lblXPlayerName" Content="X Player" ToolTip="Enter Player X name" HorizontalAlignment="Left" Margin="52,44,0,0" VerticalAlignment="Top" FontWeight="DemiBold"/>
+        <Label x:Name="lblOPlayerName" Content="O Player" ToolTip="Enter Player O name" HorizontalAlignment="Left" Margin="251,44,0,0" VerticalAlignment="Top" FontWeight="DemiBold" />
+        <!-- Current Player Label -->
+        <Label x:Name="lblCurrentPlayer" Content="Current Player" HorizontalAlignment="Left" Margin="251,71,0,0" VerticalAlignment="Top" FontWeight="DemiBold" />
+        <!-- Score Labels -->
+        <Label x:Name="lblXScore" Content="X" HorizontalAlignment="Left" Margin="412,139,0,0" VerticalAlignment="Top" FontWeight="DemiBold"/>
+        <Label x:Name="lblOScore" Content="O" HorizontalAlignment="Left" Margin="411,219,0,0" VerticalAlignment="Top" FontWeight="DemiBold"/>
+            <Label x:Name="txtCScore" Content="Cats" HorizontalAlignment="Left" Margin="404,295,0,0" VerticalAlignment="Top" FontWeight="DemiBold"/>
+
+
+        <!-- Textboxes -->
+        <!-- Players Details -->
+        <TextBox x:Name="txtXPlayerName" ToolTip="Player X name" HorizontalAlignment="Left" Margin="109,48,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" TextChanged="txtXPlayerName_TextChanged"/>
+        <TextBox x:Name="txtOPlayerName" ToolTip="Player O name" HorizontalAlignment="Left" Margin="310,48,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <!-- Current Player -->
+        <TextBox x:Name="txtCurrentPlayer" Text="X" ToolTip="Current Player" HorizontalAlignment="Left" Margin="269,98,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="48" Height="27" TextChanged="TextBox_TextChanged"/>
+        <!-- Scores Details -->
+        <TextBox x:Name="txtXPlayerScore" ToolTip="Player X total score" HorizontalAlignment="Left" Margin="390,165,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="60" Height="50" TextChanged="TextBox_TextChanged"/>
+        <TextBox x:Name="txtOPlayerScore" ToolTip="Player O total score" HorizontalAlignment="Left" Margin="390,245,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="60" Height="50" TextChanged="TextBox_TextChanged"/>
+        <TextBox x:Name="txtCPlayerScore" ToolTip="Total draws" HorizontalAlignment="Left" Margin="390,323,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="60" Height="50" TextChanged="TextBox_TextChanged"/>
+
+
+
+    </Grid>
+</Window>
