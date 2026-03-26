@@ -73,12 +73,6 @@ Currently improving on:
 
 ---
 
-## 🙌 Notes
-
-These projects were originally developed as part of my coursework, but I’ve included them here to demonstrate my practical understanding and growth in programming.
-
----
-
 ## 📬 Contact
 
 If you’d like to connect or ask about my work, feel free to reach out.
