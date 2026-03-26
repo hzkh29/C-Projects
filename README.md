@@ -1,48 +1,102 @@
-# C Projects Overview
+# 💻 C# Projects Portfolio
 
-Welcome to the C Projects repository! This repository showcases a collection of projects written in C, demonstrating various concepts, algorithms, and practical applications.
+Welcome to my C# project collection.  
+This repository showcases a series of applications I built while learning object-oriented programming and desktop development using C#.
 
-## Projects Included
+These projects reflect my growth as a developer — from understanding basic logic to building structured, user-focused applications.
 
-1. **Project 1: [Project Name]**  
-   - **Description:**  
-     A brief overview of what this project does and its purpose.
-   - **Features:**  
-     - Feature 1
-     - Feature 2
-     
-2. **Project 2: [Project Name]**  
-   - **Description:**  
-     A brief overview of what this project does and its purpose.
-   - **Features:**  
-     - Feature 1
-     - Feature 2
+---
 
-3. **Project 3: [Project Name]**  
-   - **Description:**  
-     A brief overview of what this project does and its purpose.
-   - **Features:**  
-     - Feature 1
-     - Feature 2
+## 📌 About This Repository
 
-## Prerequisites
-- C Compiler (GCC, Clang, etc.)
-- Make utility (optional, if using Makefiles)
+This repository contains multiple C# applications developed as part of my coursework and personal practice.  
 
-## How to Use
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/hzkh29/C-Projects.git
-   cd C-Projects
-   ```
-2. Navigate to the project directory and compile the code:
-   ```bash
-   cd [Project Name]
-   make  # or use the specific compile command
-   ```
-3. Run the executable:
-   ```bash
-   ./[executable_name]
-   ```
+Each project demonstrates:
+- Problem-solving using programming logic
+- Application of object-oriented principles
+- Clean and readable code structure
+- Basic UI implementation (where applicable)
 
-Feel free to explore the different projects, contribute or provide feedback!
+---
+
+## 🧩 Projects Included
+
+### 🧮 BMI Calculator
+A simple application that calculates Body Mass Index based on user input.
+
+**Key Features:**
+- Input validation
+- BMI computation logic
+- Categorization of results (e.g., Underweight, Normal, Overweight)
+
+**Concepts Used:**
+- Conditional statements (`if/else`)
+- User input handling
+- Basic UI interaction
+
+---
+
+### 📊 [Other Projects – Replace with your actual ones]
+*(You can duplicate this format for each project in your repo)*
+
+**Description:**
+Brief explanation of what the project does.
+
+**Key Features:**
+- Feature 1
+- Feature 2
+
+**Concepts Used:**
+- Concept 1
+- Concept 2
+
+---
+
+## 🛠️ Technologies Used
+
+- C#
+- .NET Framework / .NET
+- Visual Studio
+- WPF / Windows Forms (depending on your project)
+
+---
+
+## 🎯 Purpose
+
+This repository serves as:
+- A **learning archive** of my progress in C#
+- A **portfolio** to showcase my work to potential employers
+- A reflection of my ability to build functional applications from scratch
+
+---
+
+## 🚀 What I’m Learning
+
+Currently improving on:
+- Object-Oriented Programming (OOP)
+- Code structure and organization
+- Writing cleaner, more maintainable code
+- Building user-friendly interfaces
+
+---
+
+## 📈 Future Improvements
+
+- Refactor older projects for better structure
+- Add more advanced features (validation, error handling)
+- Improve UI/UX design
+- Expand into larger applications
+
+---
+
+## 🙌 Notes
+
+These projects were originally developed as part of my coursework, but I’ve included them here to demonstrate my practical understanding and growth in programming.
+
+---
+
+## 📬 Contact
+
+If you’d like to connect or ask about my work, feel free to reach out.
+
+---
