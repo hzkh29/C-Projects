@@ -36,22 +36,6 @@ A simple application that calculates Body Mass Index based on user input.
 
 ---
 
-### 📊 [Other Projects – Replace with your actual ones]
-*(You can duplicate this format for each project in your repo)*
-
-**Description:**
-Brief explanation of what the project does.
-
-**Key Features:**
-- Feature 1
-- Feature 2
-
-**Concepts Used:**
-- Concept 1
-- Concept 2
-
----
-
 ## 🛠️ Technologies Used
 
 - C#
